@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T09:02:48Z",
+  "generated": "2026-11-28T10:04:07Z",
   "image": "redis",
   "tags": {
     "6.2-pkg-latest-aarch64": {
       "app_version": "6.2.24",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:15Z",
+      "generated": "2026-11-28T09:55:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -308,7 +308,7 @@
     "7.2-pkg-latest-aarch64": {
       "app_version": "7.2.17",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:19Z",
+      "generated": "2026-11-28T09:55:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -611,7 +611,7 @@
     "7.4-pkg-latest-aarch64": {
       "app_version": "7.4.12",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:23Z",
+      "generated": "2026-11-28T09:55:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -915,7 +915,7 @@
     "8.0-pkg-latest-aarch64": {
       "app_version": "8.0.6_1",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:27Z",
+      "generated": "2026-11-28T09:55:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1220,7 +1220,7 @@
     "8.2-pkg-latest-aarch64": {
       "app_version": "8.2.11",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:31Z",
+      "generated": "2026-11-28T09:55:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1525,7 +1525,7 @@
     "8.4-pkg-latest-aarch64": {
       "app_version": "8.4.8",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:35Z",
+      "generated": "2026-11-28T09:55:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1830,7 +1830,7 @@
     "8.6-pkg-latest-aarch64": {
       "app_version": "8.6.8",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:39Z",
+      "generated": "2026-11-28T09:56:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2135,7 +2135,7 @@
     "8.8-pkg-latest-aarch64": {
       "app_version": "8.10.3",
       "arch": "aarch64",
-      "generated": "2026-11-28T08:54:11Z",
+      "generated": "2026-11-28T09:55:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [

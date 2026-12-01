@@ -7,13 +7,13 @@ build:
     - amd64
     - aarch64
   variants:
-    - tag: "8.8-pkg-latest"
+    - tag: "8.10-pkg-latest"
       pkg_name: redis
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis"
         BASE_VERSION: "15.1-latest"
-      aliases: ["8.8", "latest", "pkg", "pkg-latest"]
+      aliases: ["8.10", "latest", "pkg", "pkg-latest"]
       default: true
     - tag: "6.2-pkg-latest"
       pkg_name: redis62
@@ -36,13 +36,6 @@ build:
         PACKAGES: "redis74"
         BASE_VERSION: "15.1-latest"
       aliases: ["7.4"]
-    - tag: "8.0-pkg-latest"
-      pkg_name: redis80
-      containerfile: Containerfile.pkg
-      args:
-        PACKAGES: "redis80"
-        BASE_VERSION: "15.1-latest"
-      aliases: ["8.0"]
     - tag: "8.2-pkg-latest"
       pkg_name: redis82
       containerfile: Containerfile.pkg
@@ -64,3 +57,10 @@ build:
         PACKAGES: "redis86"
         BASE_VERSION: "15.1-latest"
       aliases: ["8.6"]
+    - tag: "8.8-pkg-latest"
+      pkg_name: redis88
+      containerfile: Containerfile.pkg
+      args:
+        PACKAGES: "redis88"
+        BASE_VERSION: "15.1-latest"
+      aliases: ["8.8"]

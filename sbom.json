@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T10:25:52Z",
+  "generated": "2026-12-01T15:45:59Z",
   "image": "redis",
   "tags": {
     "6.2-pkg-latest-amd64": {
       "app_version": "6.2.24_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:59Z",
+      "generated": "2026-12-01T15:44:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -322,7 +322,7 @@
     "7.2-pkg-latest-amd64": {
       "app_version": "7.2.17_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:25:20Z",
+      "generated": "2026-12-01T15:45:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -639,7 +639,7 @@
     "7.4-pkg-latest-amd64": {
       "app_version": "7.4.12_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:04Z",
+      "generated": "2026-12-01T15:44:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -954,10 +954,10 @@
         "total": 41
       }
     },
-    "8.0-pkg-latest-amd64": {
-      "app_version": "8.0.6_2",
+    "8.10-pkg-latest-amd64": {
+      "app_version": "8.10.3_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:27Z",
+      "generated": "2026-12-01T15:44:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1247,8 +1247,8 @@
               "RSALv2",
               "SSPLv1"
             ],
-            "name": "redis80",
-            "version": "8.0.6_2"
+            "name": "redis",
+            "version": "8.10.3_1"
           }
         ],
         "go": [],
@@ -1276,7 +1276,7 @@
     "8.2-pkg-latest-amd64": {
       "app_version": "8.2.11_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:52Z",
+      "generated": "2026-12-01T15:44:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1595,7 +1595,7 @@
     "8.4-pkg-latest-amd64": {
       "app_version": "8.4.8_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:37Z",
+      "generated": "2026-12-01T15:44:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1914,7 +1914,7 @@
     "8.6-pkg-latest-amd64": {
       "app_version": "8.6.8_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:20Z",
+      "generated": "2026-12-01T15:43:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2231,9 +2231,9 @@
       }
     },
     "8.8-pkg-latest-amd64": {
-      "app_version": "8.10.3_1",
+      "app_version": "8.8.4_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:24:43Z",
+      "generated": "2026-12-01T15:44:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2523,8 +2523,8 @@
               "RSALv2",
               "SSPLv1"
             ],
-            "name": "redis",
-            "version": "8.10.3_1"
+            "name": "redis88",
+            "version": "8.8.4_1"
           }
         ],
         "go": [],

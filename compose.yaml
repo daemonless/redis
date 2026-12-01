@@ -17,7 +17,7 @@ x-daemonless:
       options:
         - "alias:"
         - "ip4_inherit:"
-  
+
   docs:
     env:
       PUID: "User ID for the application process"
@@ -33,7 +33,7 @@ services:
     image: ghcr.io/daemonless/redis:latest
     container_name: redis
     restart: unless-stopped
-    
+
     environment:
       - PUID=1000
       - PGID=1000

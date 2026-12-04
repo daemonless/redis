@@ -18,19 +18,8 @@ Redis key-value store on FreeBSD.
 | **Source** | [https://github.com/redis/redis](https://github.com/redis/redis) |
 | **Website** | [https://redis.io/](https://redis.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `8.10` / `8.10-pkg-latest` / `latest` / `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `6.2` / `6.2-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `7.2` / `7.2-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `7.4` / `7.4-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `8.2` / `8.2-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `8.4` / `8.4-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `8.6` / `8.6-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `8.8` / `8.8-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -114,6 +103,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Redis** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install redis
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -157,6 +154,18 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `6379` | TCP | Redis port |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `8.10` / `8.10-pkg-latest` / `latest` / `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `6.2` / `6.2-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `7.2` / `7.2-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `7.4` / `7.4-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `8.2` / `8.2-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `8.4` / `8.4-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `8.6` / `8.6-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `8.8` / `8.8-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

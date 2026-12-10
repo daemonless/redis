@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T15:28:59Z",
+  "generated": "2026-12-10T11:07:16Z",
   "image": "redis",
   "tags": {
     "6.2-pkg-latest-aarch64": {
-      "app_version": "6.2.24_1",
+      "app_version": "6.2.24_2",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:27Z",
+      "generated": "2026-12-10T10:55:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "BSD3CLAUSE"
             ],
             "name": "redis62",
-            "version": "6.2.24_1"
+            "version": "6.2.24_2"
           }
         ],
         "go": [],
@@ -322,7 +322,7 @@
     "7.2-pkg-latest-aarch64": {
       "app_version": "7.2.17_1",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:30Z",
+      "generated": "2026-12-10T10:55:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -387,7 +387,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -506,7 +506,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -527,7 +527,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -583,14 +583,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -639,7 +639,7 @@
     "7.4-pkg-latest-aarch64": {
       "app_version": "7.4.12_1",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:34Z",
+      "generated": "2026-12-10T10:55:24Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -704,7 +704,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -823,7 +823,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -844,7 +844,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -900,14 +900,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -955,9 +955,9 @@
       }
     },
     "8.10-pkg-latest-aarch64": {
-      "app_version": "8.10.3_1",
+      "app_version": "8.12.0",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:22Z",
+      "generated": "2026-12-10T10:55:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1022,7 +1022,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1141,7 +1141,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1162,7 +1162,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1218,14 +1218,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1243,12 +1243,12 @@
           },
           {
             "licenses": [
-              "AGPLv3",
-              "RSALv2",
-              "SSPLv1"
+              "AGPL-3.0-only",
+              "LicenseRef-RSALv2-Redis",
+              "SSPL-1.0"
             ],
             "name": "redis",
-            "version": "8.10.3_1"
+            "version": "8.12.0"
           }
         ],
         "go": [],
@@ -1276,7 +1276,7 @@
     "8.2-pkg-latest-aarch64": {
       "app_version": "8.2.11_1",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:38Z",
+      "generated": "2026-12-10T10:55:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1341,7 +1341,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1460,7 +1460,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1481,7 +1481,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1537,14 +1537,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1593,9 +1593,9 @@
       }
     },
     "8.4-pkg-latest-aarch64": {
-      "app_version": "8.4.8_1",
+      "app_version": "8.4.8_2",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:41Z",
+      "generated": "2026-12-10T10:55:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1660,7 +1660,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1779,7 +1779,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1800,7 +1800,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1856,14 +1856,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1886,7 +1886,7 @@
               "SSPLv1"
             ],
             "name": "redis84",
-            "version": "8.4.8_1"
+            "version": "8.4.8_2"
           }
         ],
         "go": [],
@@ -1912,9 +1912,9 @@
       }
     },
     "8.6-pkg-latest-aarch64": {
-      "app_version": "8.6.8_1",
+      "app_version": "8.6.8_2",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:45Z",
+      "generated": "2026-12-10T10:55:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1979,7 +1979,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2098,7 +2098,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2119,7 +2119,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2175,14 +2175,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -2205,7 +2205,7 @@
               "SSPLv1"
             ],
             "name": "redis86",
-            "version": "8.6.8_1"
+            "version": "8.6.8_2"
           }
         ],
         "go": [],
@@ -2231,9 +2231,9 @@
       }
     },
     "8.8-pkg-latest-aarch64": {
-      "app_version": "8.8.4_1",
+      "app_version": "8.8.4_2",
       "arch": "aarch64",
-      "generated": "2026-12-04T15:18:49Z",
+      "generated": "2026-12-10T10:55:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2298,7 +2298,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2417,7 +2417,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2438,7 +2438,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2494,14 +2494,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -2524,7 +2524,7 @@
               "SSPLv1"
             ],
             "name": "redis88",
-            "version": "8.8.4_1"
+            "version": "8.8.4_2"
           }
         ],
         "go": [],

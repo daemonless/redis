@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T23:09:39Z",
+  "generated": "2026-12-15T15:32:59Z",
   "image": "redis",
   "tags": {
     "6.2-pkg-latest-amd64": {
@@ -955,9 +955,9 @@
       }
     },
     "8.10-pkg-latest-amd64": {
-      "app_version": "8.12.1",
+      "app_version": "8.12.2",
       "arch": "amd64",
-      "generated": "2026-12-13T23:08:52Z",
+      "generated": "2026-12-15T15:32:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1204,7 +1204,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1248,7 +1248,7 @@
               "SSPL-1.0"
             ],
             "name": "redis",
-            "version": "8.12.1"
+            "version": "8.12.2"
           }
         ],
         "go": [],
@@ -1274,9 +1274,9 @@
       }
     },
     "8.2-pkg-latest-amd64": {
-      "app_version": "8.2.12",
+      "app_version": "8.2.13",
       "arch": "amd64",
-      "generated": "2026-12-13T23:07:42Z",
+      "generated": "2026-12-15T15:32:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1523,7 +1523,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1567,7 +1567,7 @@
               "SSPL-1.0"
             ],
             "name": "redis82",
-            "version": "8.2.12"
+            "version": "8.2.13"
           }
         ],
         "go": [],
@@ -1593,9 +1593,9 @@
       }
     },
     "8.4-pkg-latest-amd64": {
-      "app_version": "8.4.9",
+      "app_version": "8.4.10",
       "arch": "amd64",
-      "generated": "2026-12-13T23:07:36Z",
+      "generated": "2026-12-15T15:32:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1842,7 +1842,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1886,7 +1886,7 @@
               "SSPL-1.0"
             ],
             "name": "redis84",
-            "version": "8.4.9"
+            "version": "8.4.10"
           }
         ],
         "go": [],
@@ -1912,9 +1912,9 @@
       }
     },
     "8.6-pkg-latest-amd64": {
-      "app_version": "8.6.9",
+      "app_version": "8.6.10",
       "arch": "amd64",
-      "generated": "2026-12-13T23:08:07Z",
+      "generated": "2026-12-15T15:31:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2161,7 +2161,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2205,7 +2205,7 @@
               "SSPL-1.0"
             ],
             "name": "redis86",
-            "version": "8.6.9"
+            "version": "8.6.10"
           }
         ],
         "go": [],
@@ -2231,9 +2231,9 @@
       }
     },
     "8.8-pkg-latest-amd64": {
-      "app_version": "8.8.5",
+      "app_version": "8.8.6",
       "arch": "amd64",
-      "generated": "2026-12-13T23:07:28Z",
+      "generated": "2026-12-15T15:31:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2480,7 +2480,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2524,7 +2524,7 @@
               "SSPL-1.0"
             ],
             "name": "redis88",
-            "version": "8.8.5"
+            "version": "8.8.6"
           }
         ],
         "go": [],

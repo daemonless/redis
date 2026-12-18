@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T21:41:39Z",
+  "generated": "2026-12-18T17:56:58Z",
   "image": "redis",
   "tags": {
     "6.2-pkg-latest-aarch64": {
       "app_version": "6.2.24_2",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:29:36Z",
+      "generated": "2026-12-18T17:45:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -322,7 +322,7 @@
     "7.2-pkg-latest-aarch64": {
       "app_version": "7.2.17_1",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:29:41Z",
+      "generated": "2026-12-18T17:45:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -639,7 +639,7 @@
     "7.4-pkg-latest-aarch64": {
       "app_version": "7.4.12_1",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:29:46Z",
+      "generated": "2026-12-18T17:45:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -955,9 +955,9 @@
       }
     },
     "8.10-pkg-latest-aarch64": {
-      "app_version": "8.12.0",
+      "app_version": "8.12.2",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:29:31Z",
+      "generated": "2026-12-18T17:45:24Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1248,7 +1248,7 @@
               "SSPL-1.0"
             ],
             "name": "redis",
-            "version": "8.12.0"
+            "version": "8.12.2"
           }
         ],
         "go": [],
@@ -1274,9 +1274,9 @@
       }
     },
     "8.2-pkg-latest-aarch64": {
-      "app_version": "8.2.11_1",
+      "app_version": "8.2.13",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:29:51Z",
+      "generated": "2026-12-18T17:45:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1562,12 +1562,12 @@
           },
           {
             "licenses": [
-              "AGPLv3",
-              "RSALv2",
-              "SSPLv1"
+              "AGPL-3.0-only",
+              "LicenseRef-RSALv2-Redis",
+              "SSPL-1.0"
             ],
             "name": "redis82",
-            "version": "8.2.11_1"
+            "version": "8.2.13"
           }
         ],
         "go": [],
@@ -1593,9 +1593,9 @@
       }
     },
     "8.4-pkg-latest-aarch64": {
-      "app_version": "8.4.8_2",
+      "app_version": "8.4.10",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:29:55Z",
+      "generated": "2026-12-18T17:45:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1881,12 +1881,12 @@
           },
           {
             "licenses": [
-              "AGPLv3",
-              "RSALv2",
-              "SSPLv1"
+              "AGPL-3.0-only",
+              "LicenseRef-RSALv2-Redis",
+              "SSPL-1.0"
             ],
             "name": "redis84",
-            "version": "8.4.8_2"
+            "version": "8.4.10"
           }
         ],
         "go": [],
@@ -1912,9 +1912,9 @@
       }
     },
     "8.6-pkg-latest-aarch64": {
-      "app_version": "8.6.8_2",
+      "app_version": "8.6.10",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:30:01Z",
+      "generated": "2026-12-18T17:45:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2200,12 +2200,12 @@
           },
           {
             "licenses": [
-              "AGPLv3",
-              "RSALv2",
-              "SSPLv1"
+              "AGPL-3.0-only",
+              "LicenseRef-RSALv2-Redis",
+              "SSPL-1.0"
             ],
             "name": "redis86",
-            "version": "8.6.8_2"
+            "version": "8.6.10"
           }
         ],
         "go": [],
@@ -2231,9 +2231,9 @@
       }
     },
     "8.8-pkg-latest-aarch64": {
-      "app_version": "8.8.4_2",
+      "app_version": "8.8.6",
       "arch": "aarch64",
-      "generated": "2026-12-15T21:30:05Z",
+      "generated": "2026-12-18T17:45:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2519,12 +2519,12 @@
           },
           {
             "licenses": [
-              "AGPLv3",
-              "RSALv2",
-              "SSPLv1"
+              "AGPL-3.0-only",
+              "LicenseRef-RSALv2-Redis",
+              "SSPL-1.0"
             ],
             "name": "redis88",
-            "version": "8.8.4_2"
+            "version": "8.8.6"
           }
         ],
         "go": [],

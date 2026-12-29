@@ -12,7 +12,7 @@ build:
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["8.10", "latest", "pkg", "pkg-latest"]
       default: true
     - tag: "6.2-pkg-latest"
@@ -20,47 +20,47 @@ build:
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis62"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["6.2"]
     - tag: "7.2-pkg-latest"
       pkg_name: redis72
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis72"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["7.2"]
     - tag: "7.4-pkg-latest"
       pkg_name: redis74
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis74"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["7.4"]
     - tag: "8.2-pkg-latest"
       pkg_name: redis82
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis82"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["8.2"]
     - tag: "8.4-pkg-latest"
       pkg_name: redis84
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis84"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["8.4"]
     - tag: "8.6-pkg-latest"
       pkg_name: redis86
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis86"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["8.6"]
     - tag: "8.8-pkg-latest"
       pkg_name: redis88
       containerfile: Containerfile.pkg
       args:
         PACKAGES: "redis88"
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
       aliases: ["8.8"]
